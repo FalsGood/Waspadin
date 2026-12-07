@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    },
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "outDir": "./dist-test"
+  },
+  "include": ["src/data/rules.ts", "src/utils/checkerEngine.ts", "src/data/presets.ts", "src/config/auth.ts", "src/types/navigation.ts", "src/data/articles.ts", "src/data/artikel-waspadin.json", "src/lib/googleAuthSession.ts", "scripts/run-test.ts", "scripts/run-access-test.ts", "scripts/run-oauth-test.ts"]
+}

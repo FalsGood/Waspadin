@@ -1,0 +1,226 @@
+{
+  "catatan": "Ringkasan ditulis ulang dengan kata-kata sendiri. Buka setiap tautan sebelum dirilis karena halaman bisa berubah atau dipindah. Jenis sumber 'Media mengutip instansi' berarti informasinya bersumber dari instansi resmi tetapi dimuat oleh media.",
+  "terakhir_dicek": "2026-11-26",
+  "artikel": [
+    {
+      "id": 1,
+      "judul": "Ciri-ciri lowongan kerja palsu versi Kemnaker",
+      "kategori": "Lowongan Kerja",
+      "ringkasan": "Kemnaker menyebut pungutan biaya dalam proses rekrutmen hampir pasti penipuan. Salah satu ciri lainnya adalah tawaran gaji yang tidak masuk akal untuk posisi yang tidak jelas.",
+      "sumber": "Metro TV",
+      "jenis_sumber": "Media mengutip instansi",
+      "instansi_rujukan": "Kemnaker",
+      "tanggal_terbit": "2025-01-13",
+      "url": "https://www.metrotvnews.com/read/bzGCROdY-perhatikan-ini-ciri-ciri-lowongan-kerja-palsu"
+    },
+    {
+      "id": 2,
+      "judul": "Cara memverifikasi lowongan dan melapor ke Kemnaker",
+      "kategori": "Lowongan Kerja",
+      "ringkasan": "Kemnaker mengajak pencari kerja memastikan legalitas perusahaan lewat situs resmi sebelum wawancara. Pengaduan bisa disampaikan lewat situs Kemnaker atau hotline 1500630, dan lowongan valid tersedia di portal Karirhub.",
+      "sumber": "Liputan6",
+      "jenis_sumber": "Media mengutip instansi",
+      "instansi_rujukan": "Kemnaker",
+      "tanggal_terbit": null,
+      "url": "https://www.liputan6.com/cek-fakta/read/5747000/kemnaker-imbau-masyarakat-waspada-penipuan-lowongan-kerja"
+    },
+    {
+      "id": 3,
+      "judul": "5 ciri penipuan lowongan kerja",
+      "kategori": "Lowongan Kerja",
+      "ringkasan": "Ciri yang dirangkum dari unggahan Kemnaker: banyak salah ketik, permintaan uang dengan alasan tidak jelas, gaji besar untuk posisi biasa, permintaan data pribadi seperti KK atau KTP, dan email yang tidak profesional atau meniru perusahaan besar.",
+      "sumber": "detikFinance",
+      "jenis_sumber": "Media mengutip instansi",
+      "instansi_rujukan": "Kemnaker",
+      "tanggal_terbit": "2024-05-24",
+      "url": "https://finance.detik.com/tips-dan-trik/d-7355292/5-ciri-ciri-penipuan-lowongan-kerja-waspada"
+    },
+    {
+      "id": 4,
+      "judul": "Ciri penipuan lowongan kerja ke luar negeri untuk pekerja migran",
+      "kategori": "Lowongan Kerja",
+      "ringkasan": "Kemnaker menyebut tanda-tandanya antara lain tawaran datang dari akun media sosial perorangan yang tidak terdaftar sebagai P3MI, syarat pendaftaran terlalu ringan, gaji fantastis, dan pemungutan biaya pendaftaran.",
+      "sumber": "Kompas TV",
+      "jenis_sumber": "Media mengutip instansi",
+      "instansi_rujukan": "Kemnaker",
+      "tanggal_terbit": "2022-08-29",
+      "url": "https://www.kompas.tv/article/323252/kenali-ciri-ciri-penipuan-lowongan-kerja-ke-luar-negeri-untuk-pmi-atau-tki"
+    },
+    {
+      "id": 5,
+      "judul": "Ribuan iklan lowongan kerja luar negeri fiktif diturunkan",
+      "kategori": "Lowongan Kerja",
+      "ringkasan": "Kemkomdigi dan BP2MI menurunkan 7.908 konten iklan lowongan kerja luar negeri fiktif pada Januari hingga Agustus 2026. Siaran pers ini menegaskan bahwa penipuan berkedok lowongan kerja adalah ancaman serius.",
+      "sumber": "InfoPublik (siaran pers Komdigi)",
+      "jenis_sumber": "Instansi resmi",
+      "instansi_rujukan": "Komdigi dan BP2MI",
+      "tanggal_terbit": "2026-09-07",
+      "url": "https://infopublik.id/kategori/siaran-pers/987880/siaran-pers-lindungi-pencari-kerja-kemkomdigi-dan-bp2mi-turunkan-7908-iklan-loker-luar-negeri-fiktif"
+    },
+    {
+      "id": 6,
+      "judul": "Kemlu: gunakan jalur resmi untuk bekerja di luar negeri",
+      "kategori": "Lowongan Kerja",
+      "ringkasan": "Kemlu mengimbau agar masyarakat memakai prosedur resmi dan menghindari jalur ilegal yang tampak mudah di awal. Kasus online scam di luar negeri melonjak, dan menurut Kemlu tidak ada korban yang menandatangani kontrak di dalam negeri.",
+      "sumber": "InfoPublik",
+      "jenis_sumber": "Instansi resmi",
+      "instansi_rujukan": "Kemlu",
+      "tanggal_terbit": null,
+      "url": "https://infopublik.id/kategori/nasional-ekonomi-bisnis/938539/kemlu-ingatkan-pekerja-migran-untuk-gunakan-prosedur-resmi"
+    },
+    {
+      "id": 7,
+      "judul": "Siapa saja yang jadi korban TPPO online scam",
+      "kategori": "Lowongan Kerja",
+      "ringkasan": "Kemlu menyebut banyak korban berasal dari generasi Z berusia 18 sampai 35 tahun dan berpendidikan, bahkan ada yang bergelar S2. Salah satu modus yang dipakai adalah love scam.",
+      "sumber": "Tirto",
+      "jenis_sumber": "Media mengutip instansi",
+      "instansi_rujukan": "Kemlu",
+      "tanggal_terbit": null,
+      "url": "https://tirto.id/kemlu-ada-wni-korban-tppo-berpendidikan-s2-hj2G"
+    },
+    {
+      "id": 8,
+      "judul": "Modus kerja paruh waktu online dengan setor dana",
+      "kategori": "Lowongan Kerja",
+      "ringkasan": "OJK menemukan penawaran kerja paruh waktu sistem online yang menjanjikan bonus setelah tugas selesai, tetapi korban diminta menempatkan dana lebih dulu pada aplikasi yang disediakan pelaku.",
+      "sumber": "InfoBank News",
+      "jenis_sumber": "Media mengutip instansi",
+      "instansi_rujukan": "OJK",
+      "tanggal_terbit": null,
+      "url": "https://infobanknews.com/waspada-ojk-temui-3-modus-penipuan-baru/"
+    },
+    {
+      "id": 9,
+      "judul": "Cek legalitas penempatan pekerja migran lewat portal BP2MI",
+      "kategori": "Lowongan Kerja",
+      "ringkasan": "Legalitas job order dan penempatan pekerja migran bisa dicek lewat portal resmi pemerintah siskop2mi.bp2mi.go.id. Berita ini juga memperingatkan praktik rekrutmen pekerja migran yang menipu.",
+      "sumber": "RRI Voice of Indonesia",
+      "jenis_sumber": "Media mengutip instansi",
+      "instansi_rujukan": "BP2MI",
+      "tanggal_terbit": null,
+      "url": "https://rri.co.id/voice-of-indonesia/international/2250936/indonesia-warns-of-fraudulent-migrant-worker-recruitment-practices"
+    },
+    {
+      "id": 10,
+      "judul": "Booklet Waspada Scam Mengintai Kita (OJK)",
+      "kategori": "Penipuan",
+      "ringkasan": "Panduan singkat Satgas PASTI untuk mengenali modus seperti penawaran kerja, penipuan mengaku pihak lain, hadiah palsu, dan investasi ilegal. Korban penipuan diarahkan melapor lewat iasc.ojk.go.id, dan aktivitas keuangan ilegal lewat sipasti.ojk.go.id.",
+      "sumber": "OJK",
+      "jenis_sumber": "Instansi resmi",
+      "instansi_rujukan": "OJK / Satgas PASTI",
+      "tanggal_terbit": null,
+      "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/info-terkini/Documents/Pages/Booklet-Waspada-Penipuan-Scam-OJK/Booklet%20Waspada%20Penipuan%20Mengintai%20Kita%2c%20Ayo%20Lawan%20dan%20Hindari%21.pdf"
+    },
+    {
+      "id": 11,
+      "judul": "Kenapa harus lapor cepat setelah kena tipu",
+      "kategori": "Penipuan",
+      "ringkasan": "OJK mencatat korban rata-rata baru melapor setelah sekitar 12 jam, padahal kecepatan melapor sangat menentukan apakah dana bisa diselamatkan. Lapor ke bank atau ke Indonesia Anti-Scam Center sama-sama bisa, yang penting cepat.",
+      "sumber": "Bisnis.com",
+      "jenis_sumber": "Media mengutip instansi",
+      "instansi_rujukan": "OJK / IASC",
+      "tanggal_terbit": "2025-08-19",
+      "url": "https://finansial.bisnis.com/read/20250819/563/1903781/korban-penipuan-online-di-ri-baru-lapor-setelah-12-jam-ojk-ingatkan-pentingnya-waktu-kritis"
+    },
+    {
+      "id": 12,
+      "judul": "Perkembangan Indonesia Anti-Scam Center (IASC)",
+      "kategori": "Penipuan",
+      "ringkasan": "Sejak 22 November 2024 sampai 28 Oktober 2026, IASC menerima 737.686 laporan. Sebanyak 743.589 rekening telah diblokir, dana korban yang diblokir mencapai Rp967,5 miliar, dan Rp208,9 miliar sudah dikembalikan.",
+      "sumber": "Bisnis.com",
+      "jenis_sumber": "Media mengutip instansi",
+      "instansi_rujukan": "OJK / IASC",
+      "tanggal_terbit": "2026-11-05",
+      "url": "https://finansial.bisnis.com/read/20261105/563/2018868/ojk-blokir-743589-rekening-terkait-scam-selamatkan-dana-korban-rp9675-miliar"
+    },
+    {
+      "id": 13,
+      "judul": "Mengenal layanan CekRekening.id",
+      "kategori": "Penipuan",
+      "ringkasan": "Layanan Komdigi ini punya tiga sub-layanan, salah satunya Periksa Rekening untuk mengecek apakah rekening atau e-wallet tujuan pernah dilaporkan atas dugaan penipuan.",
+      "sumber": "JDIH Komdigi",
+      "jenis_sumber": "Instansi resmi",
+      "instansi_rujukan": "Komdigi",
+      "tanggal_terbit": null,
+      "url": "https://jdih.komdigi.go.id/infografis/view/57"
+    },
+    {
+      "id": 14,
+      "judul": "Cara cek rekening sebelum transfer",
+      "kategori": "Penipuan",
+      "ringkasan": "Langkah memeriksa rekening lewat cekrekening.id: pilih menu Periksa Rekening, tentukan jenis akun (bank atau e-wallet), lalu masukkan nama bank dan nomor rekening yang ingin dicek.",
+      "sumber": "CNN Indonesia",
+      "jenis_sumber": "Media mengutip instansi",
+      "instansi_rujukan": "Komdigi",
+      "tanggal_terbit": "2025-11-04",
+      "url": "https://www.cnnindonesia.com/edukasi/20251027112051-561-1288791/cara-cek-rekening-aman-atau-tidak-agar-bebas-dari-penipuan"
+    },
+    {
+      "id": 15,
+      "judul": "Modus salah transfer dari pinjol ilegal",
+      "kategori": "Penipuan",
+      "ringkasan": "Korban tiba-tiba menerima transfer dari pinjol ilegal padahal tidak mengajukan pinjaman. Panduan OJK: jangan gunakan dana itu, segera laporkan, dan amankan data pribadi. Laporan bisa disampaikan ke Kontak OJK di nomor 157.",
+      "sumber": "Kompas TV",
+      "jenis_sumber": "Media mengutip instansi",
+      "instansi_rujukan": "OJK",
+      "tanggal_terbit": "2025-09-22",
+      "url": "https://www.kompas.tv/info-publik/618790/panduan-hadapi-penipuan-pinjol-ilegal-dengan-modus-salah-transfer-dana"
+    },
+    {
+      "id": 16,
+      "judul": "Link palsu cek bansos Kemensos",
+      "kategori": "Penipuan",
+      "ringkasan": "Penipuan sering datang lewat pesan berantai di WhatsApp, Facebook, dan Telegram yang mengajak cek nama penerima bantuan. Kanal resmi adalah cekbansos.kemensos.go.id atau aplikasi Cek Bansos, dan Kemensos tidak meminta data pribadi lewat pesan atau tautan pribadi.",
+      "sumber": "Liputan6",
+      "jenis_sumber": "Media mengutip instansi",
+      "instansi_rujukan": "Kemensos",
+      "tanggal_terbit": null,
+      "url": "https://www.liputan6.com/cek-fakta/read/6327982/link-palsu-cek-bansos-kemensos-makin-beragam-simak-akses-resmi-pendaftaran-dan-periksa-status"
+    },
+    {
+      "id": 17,
+      "judul": "Beasiswa palsu mencatut nama perusahaan di media sosial",
+      "kategori": "Penipuan",
+      "ringkasan": "Informasi beasiswa palsu yang membawa nama Pertamina beredar di media sosial. Masyarakat diminta tidak tergiur beasiswa yang sumbernya tidak jelas dan menjaga data pribadi.",
+      "sumber": "RRI Surakarta",
+      "jenis_sumber": "Media",
+      "instansi_rujukan": null,
+      "tanggal_terbit": "2025-05-17",
+      "url": "https://rri.co.id/surakarta/cek-fakta/1522859/waspada-penipuan-beasiswa-pertamina-palsu-beredar-di-medsos"
+    },
+    {
+      "id": 18,
+      "judul": "Laman palsu bantuan insentif guru non-ASN",
+      "kategori": "Penipuan",
+      "ringkasan": "Kemendikdasmen mengimbau masyarakat mewaspadai laman palsu seputar bantuan insentif guru non-ASN dan tidak mudah percaya pada pesan, email, atau tautan yang mengatasnamakan pihak tertentu. Pola yang sama bisa menimpa bantuan atau beasiswa lain.",
+      "sumber": "Antara Jogja",
+      "jenis_sumber": "Media mengutip instansi",
+      "instansi_rujukan": "Kemendikdasmen",
+      "tanggal_terbit": null,
+      "url": "https://jogja.antaranews.com/berita/765541/kemendikdasmen-mengimbau-waspadai-laman-palsu-seputar-bantuan-insentif-guru-non-asn"
+    },
+    {
+      "id": 19,
+      "judul": "7 ciri link penipuan yang mengatasnamakan m-banking",
+      "kategori": "Penipuan",
+      "ringkasan": "Menurut CSIRT, link phishing biasanya mengatasnamakan bank lalu menakut-nakuti, memakai alamat web yang mirip tetapi sedikit berbeda dari situs resmi, dan sering tidak memakai HTTPS. Selalu verifikasi lewat kontak resmi bank.",
+      "sumber": "detikInet",
+      "jenis_sumber": "Media mengutip instansi",
+      "instansi_rujukan": "CSIRT",
+      "tanggal_terbit": null,
+      "url": "https://inet.detik.com/security/d-8013570/7-ciri-link-penipuan-mengatasnamakan-m-banking"
+    },
+    {
+      "id": 20,
+      "judul": "BSSN: link phishing dibuat mirip alamat aslinya",
+      "kategori": "Penipuan",
+      "ringkasan": "BSSN mengingatkan agar lebih jeli sebelum mengeklik link di SMS atau WhatsApp. Link phishing umumnya dibuat sedikit berbeda dari alamat resmi pihak yang dicatut, misalnya dengan menambahkan huruf atau kata di belakangnya.",
+      "sumber": "detikInet",
+      "jenis_sumber": "Media mengutip instansi",
+      "instansi_rujukan": "BSSN",
+      "tanggal_terbit": null,
+      "url": "https://inet.detik.com/security/d-7841400/jelang-lebaran-bssn-imbau-masyarakat-jangan-mudah-tergiur-sms-promosi"
+    }
+  ]
+}
