@@ -1,0 +1,4 @@
+.agents
+.agents/**
+dist-test
+.env*.local
