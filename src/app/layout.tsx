@@ -11,6 +11,9 @@ export const metadata: Metadata = {
   title: "Waspadin: Cek Penipuan Lowongan Kerja & Bantuan Dana",
   description:
     "Platform perlindungan pelajar dan pencari kerja dari loker bodong dan beasiswa palsu. Cek dulu sebelum kirim data.",
+  verification: {
+    google: "yOORrZPeZIyCH5E2B0bzKrVQSk0baL3BXr9scA1O4us",
+  },
   openGraph: {
     siteName: "Waspadin",
     title: "Waspadin: Cek Penipuan Lowongan Kerja & Bantuan Dana",
