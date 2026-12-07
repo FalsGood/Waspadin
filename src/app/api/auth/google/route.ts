@@ -16,6 +16,23 @@ export async function GET(request: NextRequest) {
 
   const nextParam = request.nextUrl.searchParams.get("next");
   const nextTab = sanitizeRedirectTab(nextParam);
+
+  // Pastikan cookie OAuth state selalu dibuat di domain yang sama dengan redirect_uri callback
+  const rawForwardedHost =
+    request.headers.get("x-forwarded-host") ||
+    request.headers.get("host") ||
+    request.nextUrl.host;
+  const currentHost = rawForwardedHost.split(",")[0].trim().toLowerCase();
+  const targetHost = new URL(origin).host.toLowerCase();
+
+  if (currentHost && targetHost && currentHost !== targetHost) {
+    const canonicalStartUrl = new URL("/api/auth/google", origin);
+    canonicalStartUrl.searchParams.set("next", nextTab);
+    const hopResponse = NextResponse.redirect(canonicalStartUrl.toString());
+    hopResponse.headers.set("Cache-Control", "no-store");
+    return hopResponse;
+  }
+
   const { stateToken, cookieValue } = createOAuthState(nextTab);
 
   const clientId = process.env.GOOGLE_CLIENT_ID!.trim();
@@ -31,6 +48,7 @@ export async function GET(request: NextRequest) {
   authUrl.searchParams.set("access_type", "online");
 
   const response = NextResponse.redirect(authUrl.toString());
+  response.headers.set("Cache-Control", "no-store");
   response.cookies.set(GOOGLE_STATE_COOKIE, cookieValue, {
     httpOnly: true,
     sameSite: "lax",

@@ -111,6 +111,7 @@ export async function GET(request: NextRequest) {
       `${origin}/?tab=${encodeURIComponent(stateCheck.next)}`
     );
 
+    response.headers.set("Cache-Control", "no-store");
     response.cookies.delete(GOOGLE_STATE_COOKIE);
     response.cookies.set(GOOGLE_SESSION_COOKIE, signedSession, {
       httpOnly: true,
